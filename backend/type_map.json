@@ -1,0 +1,19 @@
+{
+  "Rune": ["Rune"],
+  "Arme": ["Baguette", "Baton", "Arc", "Epee", "Marteau", "Dagues", "Hache", "Pelle"],
+  "Item": ["Cape", "Chapeau", "Sac_a_dos", "Ceinture", "Bottes", "Anneau", "Amulette"],
+  "Ressource": [
+    "Aile", "Carapace", "Coquille", "Cuir", "Etoffe", "Fleur", "Fruit", "Gelee", "Graine",
+    "Laine", "Legume", "Oeil", "Oeuf", "Oreille", "Os", "Patte", "Peau", "Plante", "Plume",
+    "Poil", "Poudre", "Queue", "Ressource", "Materiel_dalchimie", "Materia", "Alliage",
+    "Minerai", "Pierre_brute", "Pierre_magique", "Pierre_precieuse", "Bois", "Bourgeon",
+    "Ecorce", "Planche", "Racine", "Cereale", "Farine", "Huile", "Clefs", "Teinture",
+    "Viande", "Poisson", "Poisson_vide"
+  ],
+  "Consommable": [
+    "Friandise", "Pain", "Poisson_comestible", "Viande_comestible", "Parchemin_dexperience",
+    "Parchemin_de_caracteristique", "Objet_de_dons", "Potion_de_forgemagie", "Potion",
+    "Viande_conservee"
+  ]
+}
+

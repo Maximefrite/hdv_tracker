@@ -1,0 +1,104 @@
+{
+  "Alchimistes": [
+    "Materiel_dalchimie",
+    "Materia",
+    "Objet_de_dons",
+    "Potion",
+    "Potion_de_forgemagie",
+    "Teinture"
+  ],
+  "Mineur": [
+    "Alliage",
+    "Minerai",
+    "Pierre_brute",
+    "Pierre_magique",
+    "Pierre_precieuse"
+  ],
+  "Boulanger": [
+    "Pain",
+    "Friandise"
+  ],
+  "Bricoleur": [
+    "Clefs"
+  ],
+  "Bucheron": [
+    "Bois",
+    "Bourgeon",
+    "Ecorce",
+    "Planche",
+    "Racine"
+  ],
+  "Rune": [
+    "Rune"
+  ],
+  "Forgeron": [
+    "Epee",
+    "Marteau",
+    "Dagues",
+    "Hache",
+    "Pelle"
+  ],
+  "Sculpteur": [
+    "Baguette",
+    "Baton",
+    "Arc"
+  ],
+  "Tailleur": [
+    "Cape",
+    "Chapeau",
+    "Sac_a_dos"
+  ],
+  "Cordonnier": [
+    "Ceinture",
+    "Botte"
+  ],
+  "Bijoutier": [
+    "Anneau",
+    "Amulette"
+  ],
+  "Paysan": [
+    "Cereale",
+    "Farine",
+    "Huile"
+  ],
+  "Pecheur": [
+    "Poisson",
+    "Poisson_comestible",
+    "Poisson_vide"
+  ],
+  "Document": [
+    "Parchemin_dexperience",
+    "Parchemin_de_caracteristique"
+  ],
+  "Boucher": [
+    "Viande",
+    "Viande_conservee",
+    "Viande_comestible"
+  ],
+  "Ressource": [
+    "Plante",
+    "Graine",
+    "Cuir",
+    "Peau",
+    "Aile",
+    "Carapace",
+    "Coquille",
+    "Etoffe",
+    "Fleur",
+    "Fruit",
+    "Gelee",
+    "Laine",
+    "Legume",
+    "Oeil",
+    "Oeuf",
+    "Oreille",
+    "Os",
+    "Patte",
+    "Plume",
+    "Poil",
+    "Poudre",
+    "Queue",
+    "Ressource"
+  ]
+}
+
